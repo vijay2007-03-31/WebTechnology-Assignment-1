@@ -1,0 +1,202 @@
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #e0f2fe,
+        #f0fdf4
+    );
+
+    min-height: 100vh;
+
+    padding: 30px 15px;
+}
+
+/* Main container */
+.container {
+    max-width: 700px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #14532d;
+
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+
+    margin-bottom: 25px;
+}
+
+/* Product card */
+.product {
+    background: #f8fafc;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+}
+
+.product h2 {
+    color: #14532d;
+
+    margin-bottom: 15px;
+
+    font-size: 20px;
+}
+
+/* Labels */
+label {
+    display: block;
+
+    margin-top: 12px;
+    margin-bottom: 5px;
+
+    font-weight: bold;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+
+    padding: 11px;
+
+    border: 1px solid #aaa;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+
+    border: 2px solid #14532d;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+button {
+    flex: 1;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #14532d;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+button.reset {
+    background: #666;
+}
+
+/* Bill result */
+.bill-result {
+    margin-top: 30px;
+
+    padding: 25px;
+
+    background: #f0fdf4;
+
+    border: 2px solid #14532d;
+
+    border-radius: 10px;
+}
+
+.bill-result h2 {
+    text-align: center;
+
+    color: #14532d;
+
+    margin-bottom: 20px;
+}
+
+.bill-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #ddd;
+}
+
+.bill-result p {
+    margin: 12px 0;
+
+    font-size: 17px;
+}
+
+.final {
+    font-size: 21px !important;
+
+    color: #14532d;
+
+    font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .bill-item {
+        flex-direction: column;
+
+        gap: 5px;
+    }
+}
